@@ -1,0 +1,14 @@
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/bin/Debug/net9.0/WhosThatPoke
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/bin/Debug/net9.0/WhosThatPoke.deps.json
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/bin/Debug/net9.0/WhosThatPoke.runtimeconfig.json
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/bin/Debug/net9.0/WhosThatPoke.dll
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/bin/Debug/net9.0/WhosThatPoke.pdb
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.AssemblyInfoInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.AssemblyInfo.cs
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.csproj.CoreCompileInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.dll
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/refint/WhosThatPoke.dll
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.pdb
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/WhosThatPoke.genruntimeconfig.cache
+/Users/matthewgibson/Projects/CsharpProjects/WhosThatPoke/WhosThatPoke/obj/Debug/net9.0/ref/WhosThatPoke.dll
